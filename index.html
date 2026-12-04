@@ -54,7 +54,7 @@ const pages = {
       <b>Instagram</b> - <a href="https://instagram.com/ange1bitten" target="_blank" rel="noopener">@ange1bitten</a></p>
       <p>Looking forward to your message!</p>
     </div>
-
+    <!-- GIF: the GIF lives in media/dance.gif -->
     <div class="gif"><img src="media/dance.gif" alt="" onerror="this.remove()"></div>
   </div>`,
   trash: `<p><b>Trash</b></p><p>Nothing here. Nice try.</p>`
@@ -81,7 +81,6 @@ folders.forEach(([name,x,y]) => {
   b.className = "item";
   b.style.cssText = `left:${x}%;top:${y}%`;
   b.innerHTML = `<span class="${name.endsWith(".pdf") ? "file" : "folder"}"></span>${name}`;
-  b.onclick = () => name === "CV.pdf" ? window.open("cv.pdf","_blank") : open(name);
   desk.append(b);
 });
 document.querySelectorAll("[data-open]").forEach(b => b.onclick = () => { desk.hidden = false; open(b.dataset.open); });
@@ -97,15 +96,6 @@ addEventListener("keydown", e => {
   if (!lock.classList.contains("gone")) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); unlock(); } }
   else if (e.key === "Escape") $(".close").click();
 });
-
-// coming back from another page: skip the lockscreen
-const go = location.hash.slice(1);
-if (go) {
-  lock.classList.add("gone");
-  lock.style.display = "none";
-  desk.hidden = false;
-  if (pages[go]) open(go);
-}
 </script>
 <script src="folders.js"></script>
 </body>
