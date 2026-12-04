@@ -85,11 +85,14 @@ folders.forEach(([name,x,y]) => {
   desk.append(b);
 });
 document.querySelectorAll("[data-open]").forEach(b => b.onclick = () => { desk.hidden = false; open(b.dataset.open); });
-$(".close").onclick = () => { win.hidden = true; desk.hidden = false; };
+// while the welcome note is open, only the red button works
+const setLocked = on => document.querySelectorAll(".dock, header").forEach(el => el.inert = on);
+$(".close").onclick = () => { win.hidden = true; desk.hidden = false; setLocked(false); };
 
 function unlock(){
   if (lock.classList.contains("gone")) return;
   lock.classList.add("gone");
+  setLocked(true);
   setTimeout(() => open("welcome"), 600);
 }
 lock.onclick = unlock;
