@@ -55,3 +55,10 @@ header svg{width:16px;height:16px;fill:none;stroke:#111;stroke-width:2;stroke-li
  header{padding:0 14px;gap:12px}header svg{display:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* dissolve between pages */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}
+/* dissolve when a window is closed */
+.win{transition:opacity .35s,display .35s allow-discrete}
+.win[hidden]{opacity:0}
