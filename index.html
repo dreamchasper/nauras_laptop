@@ -97,6 +97,18 @@ addEventListener("keydown", e => {
   if (!lock.classList.contains("gone")) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); unlock(); } }
   else if (e.key === "Escape") $(".close").click();
 });
+
+// coming back from another page: skip the lockscreen
+const go = location.hash.slice(1);
+if (go) {
+  lock.classList.add("gone");
+  lock.style.display = "none";
+  desk.hidden = false;
+  if (pages[go]) open(go);
+}
+
+<script src="folders.js"></script>
+
 </script>
 </body>
 </html>
