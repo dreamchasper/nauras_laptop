@@ -1,0 +1,18 @@
+.finder{position:fixed;left:50%;top:50%;translate:-50% -50%;display:flex;width:min(816px,92vw);height:min(455px,calc(100vh - 140px));background:#fff;color:#111;border-radius:16px;overflow:hidden;box-shadow:0 20px 60px #0006}
+.finder aside{flex:none;width:270px;background:#e8e8e8;padding:12px 10px;overflow:auto;font-size:13px}
+.finder .bar{padding:10px;margin-bottom:12px}
+.finder a.close{display:block;text-align:center;text-decoration:none}
+.side-item{display:flex;align-items:center;gap:9px;padding:5px 9px;border-radius:7px}
+.side-item.on{background:#d6d6d6}
+.side-item svg{width:18px;height:18px;fill:none;stroke:#1f62c9;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.finder h2{font-size:13px;color:#666;margin:20px 9px 8px}
+.finder main{flex:1;overflow:auto}
+.finder h1{font-size:15px;padding:20px;border-bottom:1px solid #eee}
+.grid{display:flex;flex-wrap:wrap;gap:20px;padding:30px 20px}
+.work{display:grid;justify-items:center;gap:16px;min-width:112px;max-width:150px;padding:6px;border-radius:8px;font-size:13px}
+.work:hover,.work:focus-visible{background:#0001}
+.work .folder{width:83px;height:66px}
+.work .folder:before{width:34px;height:16px}
+.work .folder:after{inset:7px 0 0}
+a.app{text-decoration:none}
+@media (max-width:600px){.finder aside{width:96px;padding:8px 4px;font-size:10px}.side-item{gap:4px;padding:5px 2px}.side-item svg{display:none}.finder .bar{padding:6px 4px}}
