@@ -7,6 +7,12 @@
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="fruit-for-thoughts.css">
 <link rel="preload" as="image" href="media/wallpaper.jpg">
+<style>
+  /* show whole photos: landscape fits the width, portrait fits the height */
+  .photo{background:none}
+  .photo img{object-fit:contain}
+  .photo:empty{background:#fff;box-shadow:inset 0 0 0 1px #ddd,0 1px 5px #0002}
+</style>
 </head>
 <body>
 

@@ -16,3 +16,10 @@
 .work .folder:after{inset:7px 0 0}
 a.app{text-decoration:none}
 @media (max-width:600px){.finder aside{width:96px;padding:8px 4px;font-size:10px}.side-item{gap:4px;padding:5px 2px}.side-item svg{display:none}.finder .bar{padding:6px 4px}}
+
+/* thumbnails: portrait keeps the height (width follows), landscape keeps the width (height follows) */
+.work{align-content:start}
+.thumb{width:88px;height:82px;display:flex;align-items:center;justify-content:center}
+.thumb img{display:block;max-width:100%;max-height:100%;box-shadow:0 1px 5px #0004}
+/* white placeholder while there is no image */
+.thumb:empty::after{content:"";width:66px;height:82px;background:#fff;box-shadow:0 1px 5px #0004}
