@@ -1,3 +1,3 @@
 # Nau's Portfolio
 Portfolio website Naura Ardelia.
-Lihat di: https://username-kamu.github.io/nauras_laptop/
+Lihat di: https://dreamchasper.github.io/nauras_laptop/
