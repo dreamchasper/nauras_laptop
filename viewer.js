@@ -1,10 +1,10 @@
 (() => {
   const albums = {
-    "anti-anxiety-club":      ["1.jpeg"],
+    "anti-anxiety-club":      ["1.jpg"],
     "angel-bite-book-covers": ["1.jpeg", "2.jpeg"],
-    "stw-jkt-freebies":       ["1.jpeg", "2.jpeg"],
-    "beomkaiholic":           ["1.jpeg"],
-    "angel-sighting":         ["1.jpeg"]
+    "stw-jkt-freebies":       ["front.png", "back.png"],
+    "beomkaiholic":           ["1.png"],
+    "angel-sighting":         ["1.png"]
   };
 
   const box = document.createElement("div");
