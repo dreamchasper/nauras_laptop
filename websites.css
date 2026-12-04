@@ -1,0 +1,26 @@
+.web{position:fixed;left:50%;top:50%;translate:-50% -50%;display:flex;flex-direction:column;width:min(1040px,94vw);height:min(700px,calc(100vh - 160px));background:#fff;color:#111;border-radius:16px;overflow:hidden;box-shadow:0 20px 60px #0006;view-transition-name:window}
+.web-top{display:flex;align-items:center;gap:20px;padding:4px 10px}
+.web-top .close{display:block;text-align:center}
+.web h1{font-size:14px}
+.tabs{flex:none;display:flex;gap:4px;margin:0 8px;padding:3px;border-radius:20px;background:#eee;overflow-x:auto;scrollbar-width:none}
+.tabs button{flex:1 0 auto;min-width:130px;padding:5px 14px;border-radius:16px;font-size:12px;color:#555;white-space:nowrap}
+.tabs button.on{background:#fff;color:#111;box-shadow:0 1px 4px #0002}
+.address{flex:none;display:flex;justify-content:space-between;gap:12px;margin:8px;padding:6px 16px;border-radius:20px;background:#f3f3f3;font-size:12px}
+.address span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#444}
+.address b{flex:none;color:#0a66d0}
+.address:hover{background:#e8f0fb}
+.stage{flex:1;min-height:0;display:block;width:100%;padding:0 8px 8px;cursor:zoom-in}
+.stage img{width:100%;height:100%;object-fit:contain;display:block}
+.strip{position:relative;flex:none;display:flex;gap:14px;padding:10px;background:#f6f6f6;overflow-x:auto}
+.strip button{flex:none;display:grid;justify-items:center;gap:5px;width:104px;padding:6px;border-radius:9px;font-size:11px;color:#555}
+.strip button.on{background:#2f6fed;color:#fff}
+.strip img{width:88px;height:64px;object-fit:contain}
+.strip span{max-width:92px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.full{position:fixed;inset:0;z-index:40;display:grid;grid-template:100%/100%;padding:48px 16px 16px;background:#000e;cursor:zoom-out}
+.full[hidden]{display:none}
+.full img{width:100%;height:100%;min-height:0;object-fit:contain}
+.full-close{position:absolute;top:10px;right:16px;font-size:28px;color:#fff}
+@media (max-width:600px){
+ .web{height:min(560px,calc(100vh - 160px))}
+ .tabs button{min-width:100px}
+}
