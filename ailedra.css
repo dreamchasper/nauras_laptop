@@ -15,11 +15,25 @@
 .work .folder:before{width:34px;height:16px}
 .work .folder:after{inset:7px 0 0}
 a.app{text-decoration:none}
-@media (max-width:600px){.finder aside{width:96px;padding:8px 4px;font-size:10px}.side-item{gap:4px;padding:5px 2px}.side-item svg{display:none}.finder .bar{padding:6px 4px}}
 
 /* thumbnails: portrait keeps the height (width follows), landscape keeps the width (height follows) */
-.work{align-content:start}
+.work{align-content:start;text-align:center}
 .thumb{width:88px;height:82px;display:flex;align-items:center;justify-content:center}
 .thumb img{display:block;max-width:100%;max-height:100%;box-shadow:0 1px 5px #0004}
 /* white placeholder while there is no image */
 .thumb:empty::after{content:"";width:66px;height:82px;background:#fff;box-shadow:0 1px 5px #0004}
+
+/* narrow window and mobile: no sidebar, title sits next to the buttons */
+@media (max-width:860px){
+ .finder{flex-direction:column}
+ .finder aside{width:auto;background:none;padding:0;overflow:visible}
+ .finder aside .side-item,.finder aside h2{display:none}
+ .finder .bar{margin:0;padding:12px;width:max-content}
+ .finder main{min-height:0}
+ .finder h1{position:absolute;top:0;left:92px;right:12px;font-size:13px;line-height:38px;padding:0;border:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .finder .grid{border-top:1px solid #eee}
+}
+@media (max-width:600px){
+ .finder{width:min(340px,88vw);height:min(460px,calc(100vh - 170px))}
+ .finder .grid{display:grid;grid-template-columns:repeat(2,116px);justify-content:center;align-content:start;column-gap:12px!important;row-gap:18px!important}
+}
