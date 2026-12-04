@@ -10,9 +10,13 @@
       const file = fileFor(button.textContent.trim());
       let exists = false;
       try { exists = (await fetch(file, { method: "HEAD", cache: "no-store" })).ok; } catch (e) {}
-      location.href = exists ? file : "404.html";
+      desk.classList.add("leaving");
+      setTimeout(() => location.href = exists ? file : "404.html", 250);
     };
   });
+
+  // show the folders again after using the browser's back button
+  addEventListener("pageshow", () => desk.classList.remove("leaving"));
 
   // coming back from another page: skip the lockscreen
   const go = location.hash.slice(1);

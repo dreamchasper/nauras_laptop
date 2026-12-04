@@ -60,6 +60,11 @@ header svg{width:16px;height:16px;fill:none;stroke:#111;stroke-width:2;stroke-li
 @view-transition{navigation:auto}
 ::view-transition-old(root){display:none}
 ::view-transition-new(root){animation:none}
-#desk{view-transition-name:desk}
 .win,.finder{view-transition-name:window}
 ::view-transition-old(*),::view-transition-new(*){animation-duration:.45s}
+
+/* desktop folders fade in and out by themselves (smoother than a page transition in Safari) */
+#desk:not([hidden]) .item{animation:desk-in .7s ease .1s backwards}
+@keyframes desk-in{from{opacity:0}}
+#desk .item{transition:opacity .25s}
+#desk.leaving .item{opacity:0}
