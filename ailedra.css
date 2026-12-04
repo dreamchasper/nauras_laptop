@@ -34,6 +34,9 @@ a.app{text-decoration:none}
  .finder .grid{border-top:1px solid #eee}
 }
 @media (max-width:600px){
- .finder{width:min(340px,88vw);height:min(460px,calc(100vh - 170px))}
- .finder .grid{display:grid;grid-template-columns:repeat(2,116px);justify-content:center;align-content:start;column-gap:12px!important;row-gap:18px!important}
+ .finder{width:min(360px,92vw);height:min(460px,calc(100vh - 170px))}
+ .finder .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-content:start;column-gap:4px!important;row-gap:18px!important;padding:24px 6px!important}
+ .finder .work{width:auto!important;min-width:0!important;max-width:none;padding:4px 0;gap:10px;font-size:11px}
+ .finder .work span:not(.thumb){font-size:11px!important}
+ .finder .thumb{max-width:100%}
 }
