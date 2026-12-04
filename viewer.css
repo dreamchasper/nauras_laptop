@@ -1,0 +1,26 @@
+.viewer{position:fixed;inset:0;z-index:20;display:grid;place-items:center;background:#0002;animation:v-in .25s}
+.viewer[hidden]{display:none}
+@keyframes v-in{from{opacity:0}}
+.v-win{display:flex;flex-direction:column;width:min(880px,94vw);height:min(640px,calc(100vh - 160px));background:#fff;color:#111;border-radius:16px;overflow:hidden;box-shadow:0 24px 70px #0007}
+.v-top{display:flex;align-items:center;gap:14px;padding:8px 12px;border-bottom:1px solid #eee}
+.v-title{flex:1;min-width:0;font-size:13px;line-height:1.3}
+.v-title b,.v-title small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v-title small{color:#777}
+.v-zoom{display:flex;border-radius:20px;box-shadow:0 1px 6px #0002}
+.v-zoom button{width:38px;height:30px;font-size:14px;color:#444}
+.v-zoom button:hover{background:#0001}
+.v-body{flex:1;display:flex;min-height:0}
+.v-list{flex:none;width:140px;overflow:auto;background:#f6f6f6;padding:10px}
+.v-list[hidden]{display:none}
+.v-list button{display:grid;justify-items:center;gap:6px;width:100%;padding:8px;margin-bottom:8px;border-radius:9px;font-size:11px;color:#555}
+.v-list button.on{background:#2f6fed;color:#fff}
+.v-list img{max-width:100%;max-height:120px;border-radius:5px}
+.v-list span{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.v-stage{flex:1;min-width:0;display:flex;overflow:auto;touch-action:pan-x pan-y;cursor:grab}
+.v-stage img{display:block;flex:none;margin:auto;height:auto}
+@media (max-width:600px){
+ .v-body{flex-direction:column-reverse}
+ .v-list{display:flex;gap:8px;width:auto;padding:8px}
+ .v-list button{flex:none;width:80px;margin:0;padding:5px}
+ .v-list img{max-height:70px}
+}
