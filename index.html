@@ -49,7 +49,13 @@ header svg{width:16px;height:16px;fill:none;stroke:#111;stroke-width:2;stroke-li
 .body{padding:24px 27px 38px;font-size:clamp(15px,2.4vw,19px);line-height:1.75;-webkit-user-select:text;user-select:text}
 .body p+p{margin-top:28px}
 .body a{color:#0a66d0}
+.bar span{font-size:12px;font-weight:700;margin-left:14px}
+.contact{display:flex;gap:24px;align-items:center;justify-content:space-between;font-size:clamp(14px,2.2vw,17px)}
+.contact a{color:inherit}
+.gif{flex:none;width:140px;height:198px;background:#f4f4f4}
+.gif img{width:100%;height:100%;object-fit:contain;display:block;background:#fff}
 @media (max-width:600px){
+ .contact{flex-direction:column;align-items:flex-start}.gif{align-self:center}
  .item{position:static;translate:none;width:auto}
  #desk:not([hidden]){display:grid}
  #desk{grid-template-columns:repeat(3,1fr);gap:18px;padding:64px 14px}
@@ -86,7 +92,7 @@ header svg{width:16px;height:16px;fill:none;stroke:#111;stroke-width:2;stroke-li
 </nav>
 
 <section class="win" id="win" hidden>
-  <div class="bar"><button class="close" aria-label="Close">×</button><i></i><i></i></div>
+  <div class="bar"><button class="close" aria-label="Close">×</button><i></i><i></i><span></span></div>
   <div class="body"></div>
 </section>
 
@@ -98,7 +104,17 @@ const pages = {
     <p>Just click on the folders or perhaps some of the apps on the dock, easy peasy. Close this message and go go go!</p>`,
   files: `<p><b>My works</b></p><p>Close this window and pick a folder on the desktop.</p>`,
   photos: `<p><b>Photos</b></p><p>Photos coming soon.</p>`,
-  mail: `<p><b>Say hi!</b></p><p>Email: <a href="mailto:youremail@example.com">youremail@example.com</a></p>`,
+  mail: `<div class="contact">
+    <div>
+      <p><b>Interested to work together?</b></p>
+      <p>Contact me at:<br>
+      <b>Email</b> - <a href="mailto:angelbitten304@gmail.com">angelbitten304@gmail.com</a><br>
+      <b>Instagram</b> - <a href="https://instagram.com/ange1bitten" target="_blank" rel="noopener">@ange1bitten</a></p>
+      <p>Looking forward to your message!</p>
+    </div>
+    <!-- GIF: upload a file named dance.gif next to index.html -->
+    <div class="gif"><img src="dance.gif" alt="" onerror="this.remove()"></div>
+  </div>`,
   trash: `<p><b>Trash</b></p><p>Nothing here. Nice try.</p>`
 };
 // name, left %, top % (positions from your design)
@@ -114,6 +130,8 @@ const win = $("#win"), desk = $("#desk"), lock = $("#lock");
 
 function open(key){
   $(".body").innerHTML = pages[key] || `<p><b>${key}</b></p><p>Works coming soon.</p>`;
+  $(".bar span").textContent = key === "mail" ? "Notes" : "";
+  win.style.width = key === "mail" ? "min(584px,92vw)" : "";
   win.hidden = false;
 }
 folders.forEach(([name,x,y]) => {
