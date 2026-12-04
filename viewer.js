@@ -1,6 +1,6 @@
 (() => {
   const albums = {
-    "anti-anxiety-club":      ["1.jpg"],
+    "anti-anxiety-club":      ["1.png"],
     "angel-bite-book-covers": ["1.jpeg", "2.jpeg"],
     "stw-jkt-freebies":       ["front.png", "back.png"],
     "beomkaiholic":           ["1.png"],
