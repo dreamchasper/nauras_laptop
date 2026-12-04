@@ -19,7 +19,7 @@ a.app{text-decoration:none}
 /* thumbnails: portrait keeps the height (width follows), landscape keeps the width (height follows) */
 .work{align-content:start;text-align:center}
 .thumb{width:88px;height:82px;display:flex;align-items:center;justify-content:center}
-.thumb img{display:block;max-width:100%;max-height:100%;box-shadow:0 1px 5px #0004}
+.thumb img{display:block;max-width:88px;max-height:82px;box-shadow:0 1px 5px #0004}
 /* white placeholder while there is no image */
 .thumb:empty::after{content:"";width:66px;height:82px;background:#fff;box-shadow:0 1px 5px #0004}
 
@@ -39,4 +39,5 @@ a.app{text-decoration:none}
  .finder .work{width:auto!important;min-width:0!important;max-width:none;padding:4px 0;gap:10px;font-size:11px}
  .finder .work span:not(.thumb){font-size:11px!important}
  .finder .thumb{max-width:100%}
+ .finder .thumb img{max-width:min(88px,100%)}
 }
