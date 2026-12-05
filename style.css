@@ -1,10 +1,10 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;overflow:hidden}
-body{font-family:-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif;background:#7a2a24 url(media/wallpaper.jpg) center/cover;color:#fff;-webkit-user-select:none;user-select:none}
+body{font-family:-apple-system,BlinkMacSystemFont,Inter,"Segoe UI",sans-serif;background:#7a2a24 url(media/wallpaper.webp) center/cover;color:#fff;-webkit-user-select:none;user-select:none}
 button,a{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:none}
 
 /* lockscreen */
-#lock{position:fixed;inset:0;z-index:50;background:#7a2a24 url(media/wallpaper.jpg) center/cover;text-align:center;transition:transform .8s cubic-bezier(.7,0,.2,1),opacity .8s,visibility .8s}
+#lock{position:fixed;inset:0;z-index:50;background:#7a2a24 url(media/wallpaper.webp) center/cover;text-align:center;transition:transform .8s cubic-bezier(.7,0,.2,1),opacity .8s,visibility .8s}
 #lock.gone{transform:translateY(-100%);opacity:0;visibility:hidden}
 .date{margin-top:9vh;font-weight:600;font-size:clamp(17px,2.6vh,24px);text-shadow:0 1px 6px #0004}
 .time{font-weight:700;line-height:1.1;font-size:min(15vh,24vw);color:#fff;opacity:.72;-webkit-text-stroke:1px #fff9;text-shadow:0 4px 24px #0003}
